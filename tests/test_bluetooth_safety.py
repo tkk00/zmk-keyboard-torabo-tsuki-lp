@@ -50,7 +50,7 @@ class BluetoothSafetyTests(unittest.TestCase):
         self.assertIn(f"bindings = <&mo {SYSTEM_LAYER}>;", system)
         self.assertIn("key-positions = <18 22>;", system)
         self.assertEqual(layer0[1][18 - 12], "&kp Y")
-        self.assertEqual(layer0[1][22 - 12], "&lt 5 P")
+        self.assertEqual(layer0[1][22 - 12], "&kp P")
         # Typing "py" quickly (pya/pyu/pyo) must not enter the layer.
         self.assertIn("require-prior-idle-ms = <300>;", system)
         # No hold-tap, toggle or other key may reach the system layer.
