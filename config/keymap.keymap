@@ -221,7 +221,7 @@
 &trans  &trans            &trans        &trans         &trans           &trans                                                        &trans                  &trans          &trans                  &trans           &trans                   &trans
 &trans  &kp F1            &kp F2        &kp F3         &kp F4           &kp F5                                                        &kp LC(LG(LEFT_ARROW))  &kp HOME        &kp UP_ARROW            &kp END          &kp LC(LG(RIGHT_ARROW))  &trans
 &trans  &kp F6            &kp F7        &kp F8         &mt LEFT_WIN F9  &kp F10    &trans                     &trans                  &kp LC(LEFT_ARROW)      &kp LEFT_ARROW  &kp DOWN                &kp RIGHT        &kp LC(RIGHT)            &trans
-&trans  &kp LEFT_SHIFT    &kp INS       &kp LG(SLASH)  &kp F11          &kp F12    &kp DELETE                 &mt LEFT_WIN TAB        &kp LG(TAB)             &kp PAGE_UP     &kp LG(LS(LEFT_ARROW))  &kp PAGE_DOWN    &kp RIGHT_SHIFT          &trans
+&trans  &kp LEFT_SHIFT    &kp INS       &kp LG(SLASH)  &kp F11          &kp F12    &kp DELETE                 &mt LEFT_WIN TAB        &kp LG(TAB)             &kp LC(PAGE_UP)  &kp LG(LS(LEFT_ARROW))  &kp LC(PAGE_DOWN)  &kp RIGHT_SHIFT          &trans
 &trans  &kp LEFT_CONTROL  &kp LEFT_WIN  &kp LEFT_ALT   &kp LANGUAGE_2   &kp SPACE  &mt LEFT_SHIFT LANGUAGE_1  &mt LEFT_ALT BACKSPACE  &mt LEFT_CONTROL ENTER  &trans          &trans                  &kp PRINTSCREEN  &kp RIGHT_CONTROL        &trans
             >;
         };
@@ -250,8 +250,8 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                          &trans     &trans              &trans  &trans               &trans             &trans
 &trans  &trans  &trans  &trans  &trans  &trans                          &kp LC(X)  &kp LC(C)           &trans  &kp LC(V)            &kp LG(V)          &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans          &trans  &trans     &kp LA(LEFT_ARROW)  &trans  &kp LA(RIGHT_ARROW)  &kp C_MUTE         &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &studio_unlock  &trans  &trans     &kp LC(PAGE_UP)     &trans  &kp LC(PAGE_DOWN)    &kp C_VOLUME_UP    &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans          &trans  &kp PAGE_UP  &kp LA(LEFT_ARROW)  &trans  &kp LA(RIGHT_ARROW)  &kp C_MUTE         &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &studio_unlock  &trans  &kp PAGE_DOWN  &kp LC(PAGE_UP)     &trans  &kp LC(PAGE_DOWN)    &kp C_VOLUME_UP    &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans          &trans  &trans     &trans              &trans  &trans               &kp C_VOLUME_DOWN  &trans
             >;
         };
