@@ -154,7 +154,6 @@
             #binding-cells = <2>;
             flavor = "balanced";
             tapping-term-ms = <200>;
-            require-prior-idle-ms = <150>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&jp_backslash>;
         };
@@ -171,14 +170,13 @@
         };
 
         // Shared by every mod-tap key (home row and thumbs alike).
-        // require-prior-idle-ms: pressed within 150 ms of the previous key -> always the tap.
         // quick-tap-ms: tap, then press again and hold within 175 ms -> key repeat, not the modifier.
+        // No require-prior-idle-ms: it turned Shift+Enter (Z) and thumb Ctrl into taps right after typing.
         mt: mod_tap {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
             tapping-term-ms = <200>;
-            require-prior-idle-ms = <150>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&kp>;
 
@@ -200,7 +198,7 @@
             bindings = <
 &kp ESC    &kp N1                &kp N2        &kp N3              &kp N4                     &kp N5                                                                   &kp N6                  &kp N7  &kp N8       &kp N9     &kp N0                            &kp BSPC
 &kp TAB    &kp Q                 &kp W         &kp E               &kp R                      &kp T                                                                    &kp Y                   &kp U   &kp I        &kp O      &kp P                             &kp BSPC
-&kp CAPS   &kp A                 &kp S         &kp D               &mt LEFT_WIN F             &kp G                 &trans                     &trans                  &kp H                   &kp J   &lt 5 K      &kp L      &jp_minus_lt 2 0                  &kp SQT
+&kp CAPS   &kp A                 &mt LEFT_WIN S  &kp D               &mt LEFT_WIN F             &kp G                 &trans                     &trans                  &kp H                   &kp J   &lt 5 K      &kp L      &jp_minus_lt 2 0                  &kp SQT
 &kp LSHFT  &mt LEFT_SHIFT Z      &kp X         &kp C               &kp V                      &kp B                 &kp DELETE                 &mt RIGHT_ALT TAB       &kp N                   &kp M   &lt 5 COMMA  &kp DOT    &mt LEFT_SHIFT SLASH              &kp RSHFT
 &kp LCTRL  &kp LC(LEFT_CONTROL)  &kp LEFT_WIN  &mt LEFT_ALT GRAVE  &trackpad_lt 1 LANGUAGE_2  &trackpad_lt 2 SPACE  &mt LEFT_SHIFT LANGUAGE_1  &mt LEFT_ALT BACKSPACE  &mt LEFT_CONTROL ENTER  &trans  &trans       &jp_grave  &jp_backslash_mt RIGHT_CONTROL 0  &kp RCTRL
             >;
